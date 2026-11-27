@@ -609,7 +609,7 @@ function generateProductPdfHtml(product: ReturnType<typeof getProductBySlug>): s
   <div class="footer">
     <div>
       <div class="footer-brand">Grafian Pharmaceuticals</div>
-      <div>H.No. 3-4-16, Shankuchakra Hemasouda Apartment, Srinivasapuram Colony, Ramanthapur, Hyderabad - 500013</div>
+      <div>H.N. 2-3-647/A/80, New Premnagar, Amberpet, Hyderabad - 500013</div>
       <div>Phone: ${company.phones.join(', ')} • Email: ${company.emails[0]}</div>
     </div>
     <div style="text-align: right;">

@@ -7,8 +7,8 @@ export const company = {
   description:
     'Grafian Pharmaceuticals is a Hyderabad-based pharmaceutical company dedicated to delivering high-quality, evidence-based formulations across cardiovascular, diabetic, and general care segments. Our mission is to make trusted medicines accessible to doctors, distributors and healthcare professionals across India.',
   address: {
-    line1: 'H.No. 3-4-16, Shankuchakra Hemasouda Apartment',
-    line2: 'Srinivasapuram Colony, Ramanthapur',
+    line1: 'H.N. 2-3-647/A/80',
+    line2: 'New Premnagar, Amberpet',
     city: 'Hyderabad',
     state: 'Telangana',
     pincode: '500013',
@@ -16,7 +16,7 @@ export const company = {
   },
   phones: ['+91 75698 97122'],
   emails: ['grafianpharma@yahoo.com'],
-  mapQuery: 'Ramanthapur, Hyderabad, Telangana 500013',
+  mapQuery: 'H.N. 2-3-647/A/80, New Premnagar, Amberpet, Hyderabad, Telangana 500013',
   whatsapp: '917569897122', // WhatsApp number with country code, no +
   established: '2023',
   social: {
@@ -27,6 +27,13 @@ export const company = {
 };
 
 export const certifications = [
+  {
+    id: 'address-proof',
+    name: 'Address Proof',
+    shortName: 'Address Proof',
+    image: '/uploads/medicin/telegram-cloud-photo-size-5-6073342803661492628-y.jpg',
+    description: 'Address verification document for the Grafian Pharmaceuticals registered head office.',
+  },
   {
     id: 'who-gmp',
     name: 'WHO-GMP Certified',
